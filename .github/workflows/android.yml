@@ -23,7 +23,7 @@ jobs:
         run: flutter --version
 
       - name: Create Android Project
-        run: flutter create .
+        run: flutter create . --project-name city_life_simulator
 
       - name: Install Dependencies
         run: flutter pub get
